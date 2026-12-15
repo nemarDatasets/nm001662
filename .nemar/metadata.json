@@ -1,0 +1,93 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Santuz, Alessandro": {
+      "orcid": "0000-0002-6577-5101",
+      "affiliations": [
+        {
+          "name": "Humboldt-Universität zu Berlin, Dalhousie University"
+        }
+      ]
+    },
+    "Ekizos, Antonis": {},
+    "Kunimasa, Yoko": {},
+    "Kijima, Kota": {},
+    "Ishikawa, Masaki": {},
+    "Arampatzis, Adamantios": {
+      "orcid": "0000-0002-4985-0335",
+      "affiliations": [
+        {
+          "name": "Humboldt-Universität zu Berlin"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.6655814",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001662",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001662",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Lower complexity of motor primitives ensures robust control of high-speed human locomotion",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "267 MB (181 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv"
+  ],
+  "description": "A BIDS derivative of surface electromyography recordings from 30 participants walking and running on a treadmill at several speeds, comprising 180 recordings of 12 right-side leg and hip muscles. The legacy device-filtered raw EMG time series from the source Zenodo deposit were converted to 24-bit BDF without resampling or further filtering. The data support research on motor primitives and the control of high-speed human locomotion.",
+  "methods_description": "Surface EMG was recorded from 12 right-side muscles during treadmill walking and running. The acquisition device band-pass filtered the signals at 10-500 Hz, and the paper reports a 2000 Hz acquisition rate. The deposited timestamp grids are 2000 Hz (P01-P15) and 1000 Hz (P16-P30). Signals were converted to BDF with original sample counts preserved.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "Locomotion",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008124"
+    },
+    {
+      "term": "Walking",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+    },
+    {
+      "term": "Running",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012420"
+    },
+    {
+      "term": "motor primitives"
+    },
+    {
+      "term": "muscle synergies"
+    }
+  ],
+  "source_hash": "fd186cdc84e8abe2dd9a51bdcea877aaac32673c042805c81c4e3c6abf21b0d0"
+}
