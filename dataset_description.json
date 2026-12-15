@@ -1,0 +1,35 @@
+{
+  "Name": "Lower complexity of motor primitives ensures robust control of high-speed human locomotion",
+  "BIDSVersion": "1.11.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "h2-r429-s0 EMG BDF converter",
+      "Version": "1.0.0",
+      "Description": "Conversion of deposited device-filtered legacy RAW_EMG time series to 24-bit BDF without resampling or additional filtering."
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Santuz, Alessandro",
+    "Ekizos, Antonis",
+    "Kunimasa, Yoko",
+    "Kijima, Kota",
+    "Ishikawa, Masaki",
+    "Arampatzis, Adamantios"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.6655814",
+      "URL": "https://zenodo.org/records/6655814",
+      "Version": "3"
+    }
+  ],
+  "EthicsApprovals": [
+    "This study was reviewed and approved by the Ethics Committees of the Humboldt-Universität zu Berlin and Osaka University of Health and Sport Sciences."
+  ],
+  "Version": "1.0.0",
+  "ReferencesAndLinks": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7610320/"
+  ]
+}

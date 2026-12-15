@@ -1,0 +1,13 @@
+name	type	units	sampling_frequency	status
+MA	EMG	n/a	1000	good
+FL	EMG	n/a	1000	good
+RF	EMG	n/a	1000	good
+VM	EMG	n/a	1000	good
+VL	EMG	n/a	1000	good
+ST	EMG	n/a	1000	good
+BF	EMG	n/a	1000	good
+TA	EMG	n/a	1000	good
+PL	EMG	n/a	1000	good
+GM	EMG	n/a	1000	good
+GL	EMG	n/a	1000	good
+SO	EMG	n/a	1000	good

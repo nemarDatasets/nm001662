@@ -1,0 +1,21 @@
+{
+  "TaskName": "running",
+  "TaskDescription": "Treadmill running at 6.9 m/s; speed label encodes upstream speed in tenths of m/s.",
+  "SamplingFrequency": 1000,
+  "PowerLineFrequency": "n/a",
+  "EMGChannelCount": 12,
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Right-side MA, FL, RF, VM, VL, ST, BF, TA, PL, GM, GL and SO muscles, as listed in the source record and paper.",
+  "EMGReference": "bipolar",
+  "Manufacturer": "Cometa",
+  "ManufacturersModelName": "Wave Plus wireless EMG",
+  "HardwareFilters": {
+    "Bandpass": {
+      "HighpassCutoffFrequency": 10,
+      "LowpassCutoffFrequency": 500
+    }
+  },
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 22.822,
+  "RecordingType": "continuous"
+}
