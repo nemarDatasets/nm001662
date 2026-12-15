@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Lower complexity of motor primitives ensures robust control of high-speed human locomotion",
+  "description": "This derivative dataset provides surface electromyography (EMG) recordings from 30 participants walking and running on a treadmill at multiple speeds. It contains 180 recordings of 12 right-side leg and hip muscles, converted to 24-bit BDF without additional filtering or resampling. The data support research on the complexity of motor primitives and the control of high-speed human locomotion.",
+  "methods_description": "Surface EMG was recorded from 12 right-side muscles during treadmill walking and running. The acquisition device band-pass filtered the signals at 10-500 Hz, and the paper reports a 2000 Hz sampling rate. The deposited timestamp grids are 2000 Hz for P01-P15 and 1000 Hz for P16-P30. The legacy RAW_EMG time series were converted to BDF without further filtering or resampling, so the only change is quantization.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Santuz, Alessandro": {
       "orcid": "0000-0002-6577-5101",
@@ -23,41 +28,6 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.6655814",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001662",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001662",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Lower complexity of motor primitives ensures robust control of high-speed human locomotion",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "emg"
-  ],
-  "resource_type_specific": "EMG Dataset",
-  "sizes": [
-    "267 MB (181 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".json",
-    ".tsv"
-  ],
-  "description": "A BIDS derivative of surface electromyography recordings from 30 participants walking and running on a treadmill at several speeds, comprising 180 recordings of 12 right-side leg and hip muscles. The legacy device-filtered raw EMG time series from the source Zenodo deposit were converted to 24-bit BDF without resampling or further filtering. The data support research on motor primitives and the control of high-speed human locomotion.",
-  "methods_description": "Surface EMG was recorded from 12 right-side muscles during treadmill walking and running. The acquisition device band-pass filtered the signals at 10-500 Hz, and the paper reports a 2000 Hz acquisition rate. The deposited timestamp grids are 2000 Hz (P01-P15) and 1000 Hz (P16-P30). Signals were converted to BDF with original sample counts preserved.",
   "keywords": [
     {
       "term": "Electromyography",
@@ -89,5 +59,38 @@
       "term": "muscle synergies"
     }
   ],
-  "source_hash": "fd186cdc84e8abe2dd9a51bdcea877aaac32673c042805c81c4e3c6abf21b0d0"
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.6655814",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001662",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001662",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "sizes": [
+    "267 MB (181 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "0209916b76481eef839b6bf51881ac373309c61a7dbd5265e67e7e246ceb9b56"
 }
